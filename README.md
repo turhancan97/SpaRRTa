@@ -1,5 +1,7 @@
 # SpaRRTa: A Synthetic Benchmark for Evaluating Spatial Intelligence in Visual Foundation Models
 
+This is the evaluation code. Scene generation, documentation and the project website are in [gmum/SpaRRTa](https://github.com/gmum/SpaRRTa).
+
 Official implementation of **SpaRRTa**, a synthetic benchmark that probes whether Visual
 Foundation Models (VFMs) — such as DINO, DINOv2/v3, MAE, CroCo, VGGT, SPA and CLIP — encode
 the **spatial relations between objects** in a scene.
@@ -481,10 +483,12 @@ Outputs default to `result/attention/<environment>/`. Backbones that live in an 
 
 ```bibtex
 @article{kargin2026sparrta,
-  title   = {SpaRRTa: A Synthetic Benchmark for Evaluating Spatial Intelligence in Visual Foundation Models},
-  author  = {Karg{\i}n, Turhan Can and Jasi{\'n}ski, Wojciech and Pardyl, Adam and Zieli{\'n}ski, Bartosz and Przewi{\k{e}}{\'z}likowski, Marcin},
-  journal = {arXiv preprint arXiv:2601.11729},
-  year    = {2026}
+  title={SpaRRTa: A Synthetic Benchmark for Evaluating Spatial Intelligence in Visual Foundation Models},
+  author={Turhan Can Kargin and Wojciech Jasiński and Adam Pardyl and Bartosz Zieliński and Marcin Przewięźlikowski},
+  journal={International Journal of Computer Vision},
+  year={2026},
+  doi={10.1007/s11263-026-03112-7},
+  url={https://link.springer.com/article/10.1007/s11263-026-03112-7}
 }
 ```
 
